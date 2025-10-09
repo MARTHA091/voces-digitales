@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voces Digitales - Empoderando Emprendedoras con IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+        .transition-transform {
+            transition: transform 0.3s ease-in-out;
+        }
+        .hover\:scale-105:hover {
+            transform: scale(1.05);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        :root {
+            --primary-color: #1a202c; /* Carbón/Gris muy oscuro */
+            --secondary-color: #ffffff; /* Blanco */
+            --accent-color: #d4af37; /* Dorado/Oro */
+        }
+        .bg-primary { background-color: var(--primary-color); }
+        .text-primary { color: var(--primary-color); }
+        .bg-accent { background-color: var(--accent-color); }
+        .text-accent { color: var(--accent-color); }
+        .border-accent { border-color: var(--accent-color); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navegación -->
+    <header id="header" class="bg-primary shadow-lg sticky top-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">Voces Digitales</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#sobre" class="text-white hover:text-accent transition">Sobre Nosotras</a>
+                <a href="#programas" class="text-white hover:text-accent transition">Programas</a>
+                <a href="#innovacion" class="text-white hover:text-accent transition">Innovación</a>
+                <a href="#unete" class="bg-accent text-white py-2 px-4 rounded-md hover:opacity-90 transition">Únete Ahora</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-primary/90">
+            <a href="#sobre" class="block text-white text-center py-2 hover:bg-accent">Sobre Nosotras</a>
+            <a href="#programas" class="block text-white text-center py-2 hover:bg-accent">Programas</a>
+            <a href="#innovacion" class="block text-white text-center py-2 hover:bg-accent">Innovación</a>
+            <a href="#unete" class="block text-white text-center py-4 bg-accent font-bold">Únete Ahora</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección Hero -->
+        <section class="hero-bg h-screen flex items-center justify-center text-white text-center">
+            <div class="fade-in">
+                <h1 class="text-5xl md:text-7xl font-bold text-shadow">Voces Digitales</h1>
+                <p class="text-xl md:text-2xl mt-4 text-shadow">Cerrando la brecha, una emprendedora a la vez.</p>
+                <a href="#unete" class="mt-8 inline-block bg-accent text-white py-3 px-8 rounded-md text-lg font-semibold hover:opacity-90 transition-transform transform hover:scale-105">Conviértete en Voluntaria</a>
+            </div>
+        </section>
+
+        <!-- Sección Sobre Nosotras -->
+        <section id="sobre" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-4xl mx-auto">
+                    <h2 class="text-4xl font-bold text-primary mb-12">Nuestra Esencia</h2>
+                    <div class="grid md:grid-cols-3 gap-10 text-left">
+                        <div>
+                            <h3 class="text-2xl font-bold text-primary mb-3">Nuestra Historia</h3>
+                            <p class="text-gray-600">"Voces Digitales" nació de la convicción de que la tecnología debe ser una herramienta de equidad. Somos una organización sin fines de lucro dedicada a cerrar la brecha tecnológica de género, conectando a mujeres emprendedoras con voluntarios expertos en IA para potenciar sus proyectos.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-primary mb-3">Misión</h3>
+                            <p class="text-gray-600">Empoderar a mujeres emprendedoras y madres solteras a través del conocimiento práctico en Inteligencia Artificial, conectándolas con una red de voluntarios expertos que donan su tiempo y talento.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-primary mb-3">Visión</h3>
+                            <p class="text-gray-600">Ser la comunidad líder de voluntariado tecnológico en Latinoamérica, creando un ecosistema de apoyo, innovación y crecimiento donde las mujeres empresarias prosperen y lideren en la era digital.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Presentación Fundadora -->
+                <div class="mt-20 max-w-4xl mx-auto grid md:grid-cols-3 gap-8 items-center bg-gray-50 p-8 rounded-lg shadow-md">
+                    <div class="md:col-span-1 flex justify-center">
+                        <div class="w-48 h-48 rounded-full overflow-hidden shadow-lg border-4 border-accent">
+                           <img src="https://raw.githubusercontent.com/MARTHA091/voces-digitales/main/jane.jpg" alt="Retrato de Martha Janely Zermeño Gutierrez" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="md:col-span-2 text-center md:text-left">
+                        <h3 class="text-2xl font-bold text-primary">Martha Janely Zermeño Gutierrez</h3>
+                        <p class="text-accent font-semibold mb-3">Fundadora de Voces Digitales</p>
+                        <p class="text-gray-600">"Creo firmemente en el poder de la comunidad y la tecnología para cerrar brechas. Voces Digitales nació de un sueño: ver a cada mujer emprendedora alcanzar su máximo potencial sin que la tecnología sea una barrera, sino su mejor aliada. Cada conexión que creamos, cada negocio que transformamos, es un paso hacia un futuro más equitativo y próspero para todas."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Programas de Voluntariado -->
+        <section id="programas" class="py-24 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-4xl font-bold text-primary mb-4">Nuestros Programas de Voluntariado</h2>
+                    <p class="text-lg text-gray-600">Como voluntaria o voluntario, tu conocimiento es clave. Elige el programa que mejor se adapte a tu experiencia y ayuda a una emprendedora a crecer.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Programa 1 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-bold text-primary mb-2">IA para Estrategia de Negocios</h3>
+                        <p class="text-gray-600">Ayuda a definir cómo y dónde usar la IA para que un negocio crezca y sea más competitivo.</p>
+                    </div>
+                    <!-- Programa 2 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-bold text-primary mb-2">Automatización Inteligente</h3>
+                        <p class="text-gray-600">Enseña a usar herramientas de IA para automatizar tareas repetitivas y ahorrar tiempo valioso.</p>
+                    </div>
+                    <!-- Programa 3 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-bold text-primary mb-2">Contenido y Marca con IA</h3>
+                        <p class="text-gray-600">Asesora sobre cómo crear textos, imágenes y videos para redes sociales y marketing usando IA.</p>
+                    </div>
+                    <!-- Programa 4 -->
+                    <div class="bg-white p-6 rounded-lg shadow-md text-center transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-bold text-primary mb-2">Análisis de Datos Simplificado</h3>
+                        <p class="text-gray-600">Capacita en el uso de IA para entender datos de ventas y clientes, y tomar mejores decisiones.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Innovación -->
+        <section id="innovacion" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-4xl font-bold text-primary mb-4">Mujeres Innovando con Tecnología</h2>
+                    <p class="text-lg text-gray-600">Visualiza el impacto. Mujeres como tú están liderando la transformación digital, creando soluciones y construyendo el futuro.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div>
+                        <img class="h-auto max-w-full rounded-lg shadow-lg" src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" alt="Mujer liderando una presentación de estrategia.">
+                    </div>
+                    <div>
+                        <img class="h-auto max-w-full rounded-lg shadow-lg" src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=2070&auto=format&fit=crop" alt="Equipo de mujeres colaborando en una oficina moderna.">
+                    </div>
+                    <div>
+                        <img class="h-auto max-w-full rounded-lg shadow-lg" src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop" alt="Mujer científica trabajando en un laboratorio tecnológico.">
+                    </div>
+                    <div>
+                        <img class="h-auto max-w-full rounded-lg shadow-lg" src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=2070&auto=format&fit=crop" alt="Personas trabajando con laptops en un espacio colaborativo.">
+                    </div>
+                    <div>
+                        <img class="h-auto max-w-full rounded-lg shadow-lg" src="https://images.unsplash.com/photo-1521185496955-15097b20c5fe?q=80&w=1950&auto=format&fit=crop" alt="Mujer programando en una laptop con stickers.">
+                    </div>
+                    <div>
+                        <img class="h-auto max-w-full rounded-lg shadow-lg" src="https://images.unsplash.com/photo-1573497491208-6b1acb260507?q=80&w=2070&auto=format&fit=crop" alt="Mujeres en una reunión de trabajo tecnológica.">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Únete como Voluntario (Formulario) -->
+        <section id="unete" class="py-24 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-4xl font-bold text-primary mb-4">Conviértete en Agente de Cambio</h2>
+                    <p class="text-gray-600 mb-8">Tu experiencia es la pieza clave que puede acelerar la carrera de una emprendedora. Únete a nuestra red de voluntarias y genera un impacto medible.</p>
+                </div>
+                <div class="max-w-2xl mx-auto bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop" alt="Equipo de voluntarias trabajando en un proyecto digital" class="w-full h-56 object-cover">
+                    <form id="volunteer-form" class="p-8">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 font-semibold mb-2">Nombre Completo</label>
+                            <input type="text" id="name" name="name" class="w-full p-3 border border-gray-300 rounded-md" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 font-semibold mb-2">Email</label>
+                            <input type="email" id="email" name="email" class="w-full p-3 border border-gray-300 rounded-md" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="whatsapp" class="block text-gray-700 font-semibold mb-2">WhatsApp (con código de país)</label>
+                            <input type="tel" id="whatsapp" name="whatsapp" class="w-full p-3 border border-gray-300 rounded-md" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="expertise" class="block text-gray-700 font-semibold mb-2">Área de Expertise</label>
+                            <select id="expertise" name="expertise" class="w-full p-3 border border-gray-300 rounded-md bg-white" required>
+                                <option value="">Selecciona tu área</option>
+                                <option value="IA para Estrategia de Negocios">IA para Estrategia de Negocios</option>
+                                <option value="Automatización Inteligente">Automatización Inteligente</option>
+                                <option value="Contenido Generativo y Marca">Contenido Generativo y Marca</option>
+                                <option value="Análisis de Datos">Análisis de Datos</option>
+                                <option value="Otra">Otra</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label for="motivation" class="block text-gray-700 font-semibold mb-2">Motivación</label>
+                            <textarea id="motivation" name="motivation" rows="4" class="w-full p-3 border border-gray-300 rounded-md" placeholder="¿Qué te inspira a unirte a Voces Digitales?" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-accent text-white py-3 px-6 rounded-md font-semibold hover:opacity-90 transition-transform transform hover:scale-105">Enviar Solicitud</button>
+                        <div id="form-status" class="mt-4 text-center"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-2xl font-bold">Voces Digitales</h3>
+            <p class="mt-2 mb-4">Conectando talento, transformando futuros.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="https://www.instagram.com/jan_zermeno/" target="_blank" class="hover:text-accent transition">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.012-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.08 2.525c.636-.247 1.363.416 2.427-.465C9.53 2.013 9.884 2 12.315 2zm-1.002 6.323a3.873 3.873 0 117.746 0 3.873 3.873 0 01-7.746 0zm6.134-2.89a1.433 1.433 0 100 2.866 1.433 1.433 0 000-2.866zM12 15.65a3.65 3.65 0 100-7.3 3.65 3.65 0 000 7.3z" clip-rule="evenodd" /></svg>
+                </a>
+                <a href="mailto:zermejane@outlook.com" class="hover:text-accent transition">
+                     <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.75 3h20.5c.966 0 1.75.784 1.75 1.75v14.5A1.75 1.75 0 0122.25 21H1.75A1.75 1.75 0 010 19.25V4.75C0 3.784.784 3 1.75 3zM1.5 19.25a.25.25 0 00.25.25h20.5a.25.25 0 00.25-.25V6.31l-9.62 6.037a1.748 1.748 0 01-2.26 0L1.5 6.31v12.94zM22.25 4.5H1.75a.25.25 0 00-.25.25V4.8l10.33 6.48a.25.25 0 00.34 0L22.5 4.8v-.05a.25.25 0 00-.25-.25z"/></svg>
+                </a>
+            </div>
+            <p class="mt-6 text-sm text-gray-400">&copy; 2024 Voces Digitales. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <a href="https://wa.me/525579040986?text=Hola,%20quisiera%20más%20información%20sobre%20Voces%20Digitales." target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-transform transform hover:scale-110 z-40">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" viewBox="0 0 20 20" fill="currentColor">
+            <path d="M10.526 2.486A7.5 7.5 0 002.5 9.8c0 1.42.396 2.748 1.09 3.896L2.5 17.5l3.96-1.12c1.11.603 2.37.93 3.69.93a7.5 7.5 0 007.488-7.275 7.5 7.5 0 00-7.112-7.55zM10.65 16.01c-1.15 0-2.24-.29-3.2-.82l-.23-.13-2.38.67.68-2.32-.15-.24a6.01 6.01 0 01-.89-3.32c0-3.32 2.7-6.02 6.02-6.02s6.02 2.7 6.02 6.02c0 3.32-2.7 6.02-6.02 6.02zm3.32-4.5c-.18-.1-.92-.45-1.06-.5-.14-.05-.25-.07-.35.07-.1.14-.4.45-.48.55-.08.1-.17.11-.3.07-.14-.04-1.02-.38-1.95-1.2-.72-.64-1.2-1.44-1.34-1.68-.14-.24-.01-.37.09-.48.09-.09.2-.24.3-.35.1-.12.14-.2.2-.35.07-.14.03-.28-.01-.37-.05-.1-.45-1.08-.62-1.48-.16-.39-.33-.34-.45-.34h-.25c-.12 0-.3.05-.45.24-.15.19-.58.56-.58 1.38 0 .82.6 1.6.68 1.72.08.12 1.17 1.78 2.83 2.5.38.16.68.26.91.33.4.13.75.11.96.07.26-.05.8-.33.92-.64.12-.31.12-.58.08-.64-.04-.07-.15-.11-.33-.2z" />
+        </svg>
+    </a>
+    
+    <!-- Chatbot (Placeholder) -->
+    <div id="chatbot-container" class="fixed bottom-6 left-6 z-40">
+        <button id="chatbot-toggle" class="bg-primary text-white w-16 h-16 rounded-full shadow-lg flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+        </button>
+        <div id="chatbot-window" class="hidden absolute bottom-20 left-0 w-80 h-96 bg-white rounded-lg shadow-xl flex flex-col">
+            <div class="bg-primary text-white p-3 rounded-t-lg">
+                <h3 class="font-semibold">Asistente Sofía</h3>
+            </div>
+            <div id="chat-messages" class="flex-1 p-3 overflow-y-auto">
+                <!-- Mensajes del chat aquí -->
+                <div class="mb-2 text-sm p-2 bg-gray-200 rounded-lg self-start">Hola, soy Sofía. ¿Cómo puedo ayudarte hoy?</div>
+            </div>
+            <div class="p-2 border-t">
+                <input type="text" id="chat-input" placeholder="Escribe tu mensaje..." class="w-full p-2 border rounded-md">
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        // Lógica para el menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Lógica para el formulario de voluntariado
+        const volunteerForm = document.getElementById('volunteer-form');
+        const formStatus = document.getElementById('form-status');
+
+        volunteerForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            formStatus.textContent = 'Enviando...';
+            formStatus.className = 'mt-4 text-center text-blue-600';
+
+            // REEMPLAZA ESTA URL CON TU WEBHOOK REAL DE MAKE.COM
+            const webhookUrl = 'https://hook.us1.make.com/tu-webhook-aqui';
+
+            if (webhookUrl.includes('tu-webhook-aqui')) {
+                formStatus.textContent = 'Error: Debes configurar la URL del webhook en el código.';
+                formStatus.className = 'mt-4 text-center text-red-600 font-bold';
+                return;
+            }
+
+            const formData = new FormData(volunteerForm);
+            const data = Object.fromEntries(formData.entries());
+
+            try {
+                const response = await fetch(webhookUrl, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data),
+                });
+
+                if (response.ok) {
+                    formStatus.textContent = '¡Gracias! Hemos recibido tu solicitud. Pronto nos pondremos en contacto.';
+                    formStatus.className = 'mt-4 text-center text-green-600';
+                    volunteerForm.reset();
+                } else {
+                    throw new Error('La respuesta del servidor no fue OK.');
+                }
+            } catch (error) {
+                console.error('Error al enviar el formulario:', error);
+                formStatus.textContent = 'Hubo un error al enviar tu solicitud. Por favor, inténtalo de nuevo.';
+                 formStatus.className = 'mt-4 text-center text-red-600';
+            }
+        });
+
+        // Lógica del Chatbot
+        const chatbotToggle = document.getElementById('chatbot-toggle');
+        const chatbotWindow = document.getElementById('chatbot-window');
+        const chatInput = document.getElementById('chat-input');
+        const chatMessages = document.getElementById('chat-messages');
+
+        chatbotToggle.addEventListener('click', () => {
+            chatbotWindow.classList.toggle('hidden');
+        });
+
+        chatInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter' && chatInput.value.trim() !== '') {
+                const userMessage = chatInput.value.trim();
+                appendMessage(userMessage, 'user');
+                chatInput.value = '';
+                getBotResponse(userMessage);
+            }
+        });
+
+        function appendMessage(message, sender) {
+            const messageDiv = document.createElement('div');
+            messageDiv.textContent = message;
+            if (sender === 'user') {
+                messageDiv.className = 'mb-2 text-sm p-2 bg-blue-500 text-white rounded-lg self-end text-right';
+            } else {
+                messageDiv.className = 'mb-2 text-sm p-2 bg-gray-200 rounded-lg self-start';
+            }
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight; // Auto-scroll
+        }
+
+        function getBotResponse(userMessage) {
+            const lowerCaseMessage = userMessage.toLowerCase();
+            let botReply = "Lo siento, no entiendo esa pregunta. ¿Podrías reformularla? Puedo darte información sobre los programas de voluntariado o cómo unirte.";
+
+            if (lowerCaseMessage.includes('hola') || lowerCaseMessage.includes('saludos')) {
+                botReply = "¡Hola! Soy Sofía, tu asistente virtual. ¿En qué puedo ayudarte hoy?";
+            } else if (lowerCaseMessage.includes('programa') || lowerCaseMessage.includes('voluntariado')) {
+                botReply = "Ofrecemos 4 programas de voluntariado: IA para Estrategia de Negocios, Automatización Inteligente, Contenido y Marca con IA, y Análisis de Datos Simplificado. ¿Te gustaría saber más sobre alguno en específico?";
+            } else if (lowerCaseMessage.includes('unirme') || lowerCaseMessage.includes('inscribirme')) {
+                botReply = "¡Genial! Para unirte como voluntaria, solo tienes que rellenar el formulario que se encuentra en la sección 'Conviértete en Agente de Cambio'.";
+            } else if (lowerCaseMessage.includes('gracias')) {
+                botReply = "¡De nada! Estoy aquí para ayudarte en lo que necesites.";
+            }
+
+            setTimeout(() => {
+                appendMessage(botReply, 'bot');
+            }, 1000); // Simula un pequeño retraso
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
